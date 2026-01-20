@@ -1,0 +1,32 @@
+{
+  "name": "human-node",
+  "version": "0.1.0",
+  "description": "HTTP and WebSocket starter server",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "websocket",
+    "http",
+    "express",
+    "starter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.1",
+    "express": "^4.19.2",
+    "mysql2": "^3.16.0",
+    "socket.io": "^4.8.3",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
